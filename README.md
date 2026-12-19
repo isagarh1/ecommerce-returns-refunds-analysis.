@@ -5,8 +5,6 @@
 
 An end-to-end portfolio project analysing e-commerce returns, product/category exposure, channel and customer-segment performance, return timing, and discount-related behaviour.
 
-> **Publication status:** The supplied PBIX and screenshots are included for reference, but a few Power BI presentation/reconciliation checks remain. Complete [`docs/power_bi_publication_checklist.md`](docs/power_bi_publication_checklist.md) before presenting this repository as final. Confirm dataset redistribution rights before making the CSV public.
-
 ## Business problem
 
 The business needs consolidated visibility into return performance and estimated refund exposure. The analysis identifies where returns are concentrated across monthly order cohorts, product categories and subcategories, individual products, sales channels and customer segments. It also examines how long products take to be returned and whether discount bands are associated with different return behaviour.
